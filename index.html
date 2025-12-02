@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Amit Kumar Singh</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Small libs -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- particles container -->
+  <div id="particles-js" aria-hidden="true"></div>
+
+  <!-- Header / Nav -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#home">Amit kumar singh<span></span></a>
+      <button id="menu-btn" class="menu-btn" aria-label="Toggle menu">&#9776;</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Hi, I'm <span>Amit Kumar Singh</span></h1>
+        <p class="lead">ECE student &amp; Embedded Systems enthusiast — I build embedded prototypes to bring hardware ideas to life.</p>
+        <div class="cta-row">
+          <!-- <a href="#projects" class="btn">See Projects</a> -->
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-card glass">
+        <img src="Amit photo.jpg"Amit Kumar Singh" class="profile">
+        <h3>Amit Kumar Singh</h3>
+        <p class="muted">Electronics & Communication Engineering Student</p>
+        <div class="mini-skills">
+          <span class="chip"><i class="fa-solid fa-microchip"></i> Embedded</span>
+          <span class="chip"><i class="fa-brands fa-arduino"></i> Arduino</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text glass">
+          <p>I am a passionate <strong>Electronics & Communication Engineering</strong> student with hands-on experience in embedded systems and IoT. I combine hardware know-how (sensors, microcontrollers, PCB basics) with software skills (C, Arduino, Python) to prototype practical solutions.</p>
+          <p>My interests: Embedded firmware, hardware debugging, small-signal electronics, VLSI basics and building interactive simulations using TinkerCAD. I enjoy translating circuit ideas into working prototypes and documenting them for reproducible demos.</p>
+          <ul class="about-list">
+            <li><strong>Internship:</strong> Embedded systems</li>
+            <li><strong>Tools:</strong> TinkerCAD, EasyEDA</li>
+            <li><strong>Looking for:</strong> Projects, internships & collaborations</li>
+          </ul>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat glass">
+            <h3>5+</h3><p>Projects</p>
+          </div>
+          <div class="stat glass">
+            <h3>1</h3><p>Internships</p>
+          </div>
+          <div class="stat glass">
+            <h3>ECE</h3><p>Background</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <p class="center muted">Core ECE & embedded skills</p>
+
+      <div class="skills-grid">
+        <!-- Skill card template: icon, title, description -->
+        <div class="skill card glass" data-sr>
+          <i class="fa-solid fa-microchip skill-icon"></i>
+          <h4>Embedded Systems</h4>
+          <p>MCU programming, peripherals, sensors & real-time thinking.</p>
+        </div>
+
+        <div class="skill card glass" data-sr>
+          <i class="fa-solid fa-code skill-icon"></i>
+          <h4>C Language</h4>
+          <p>Firmware development, pointers, interrupts and optimization.</p>
+        </div>
+
+        <div class="skill card glass" data-sr>
+          <i class="fa-brands fa-arduino skill-icon"></i>
+          <h4>Arduino</h4>
+          <p>Sketches, libraries, hardware interfacing and prototyping.</p>
+        </div>
+
+        <div class="skill card glass" data-sr>
+          <i class="fa-solid fa-screwdriver-wrench skill-icon"></i>
+          <h4>Field Technician Skills</h4>
+          <p>Home appliance diagnostics, wiring, troubleshooting & repair basics.</p>
+        </div>
+
+        <div class="skill card glass" data-sr>
+          <i class="fa-solid fa-cubes skill-icon"></i>
+          <h4>TinkerCAD</h4>
+          <p>Circuits simulation, breadboard designs, export code & screenshots.</p>
+        </div>
+
+        <div class="skill card glass" data-sr>
+          <i class="fa-solid fa-book-open skill-icon"></i>
+          <h4>Embedded for Beginners</h4>
+          <p>Fundamentals: ADC, timers, UARTs, power supply & PCB readiness.</p>
+        </div>
+
+        <div class="skill card glass" data-sr>
+          <i class="fa-solid fa-microchip skill-icon"></i>
+          <h4>VLSI (Beginner)</h4>
+          <p>Basic digital design concepts, CMOS logic and layout thinking.</p>
+        </div>
+
+        <div class="skill card glass" data-sr>
+          <i class="fa-brands fa-github skill-icon"></i>
+          <h4>Git & Documentation</h4>
+          <p>Version control, best practices and sharing projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+
+      <div class="contact-grid">
+        <form id="contact-form" class="contact-form glass" autocomplete="off">
+          <input name="name" type="text" placeholder="Your name" required>
+          <input name="email" type="email" placeholder="Your email" required>
+          <textarea name="message" placeholder="Your message" rows="5" required></textarea>
+          <div class="form-row">
+            <button type="submit" class="btn">Send Message</button>
+            <a class="btn btn-outline" href="http://www.linkedin.com/in/aks-73-6622801a1" target="_blank" rel="noopener">
+              <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+          </div>
+        </form>
+
+        <div class="contact-card glass">
+          <h3>Get in touch</h3>
+          <p class="muted">I'm open to internships, project collaborations and technical discussions.</p>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:aa7070ks@gmail.com">your-aa7070ks@gmail.com</a></li>
+            <li><i class="fa-brands fa-github"></i> <a href="https://github.com/singhkumaramit7007298874-crypto" target="_blank">singhkumaramit7007298874-crypto</a></li>
+            <li><i class="fa-solid fa-location-dot"></i> Prayagraj, India</li>
+          </ul>
+          <div class="social small">
+            <a href="http://www.linkedin.com/in/aks-73-6622801a1" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/singhkumaramit7007298874-crypto" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.tinkercad.com/users/dkjEGb0pkV8" target="_blank"><i class="fa-solid fa-cubes"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p> Amit Kumar Singh • Electronics & Embedded Systems</p>
+    </div>
+  </footer>
+
+</body>
+</html>
